@@ -1,13 +1,157 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
-<title>Mi página</title>
+<meta charset="UTF-8">
+<title>Pastelería Fanny </title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#fff5f7;
+}
+
+/* encabezado */
+
+header{
+background:#ff85a2;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+header h1{
+margin:0;
+font-size:40px;
+}
+
+/* menú */
+
+nav{
+background:#ffb3c6;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+margin:15px;
+text-decoration:none;
+color:white;
+font-weight:bold;
+font-size:18px;
+}
+
+/* portada */
+
+.hero{
+text-align:center;
+padding:60px;
+background:#ffd6e0;
+}
+
+.hero h2{
+font-size:35px;
+color:#b3003c;
+}
+
+/* productos */
+
+.productos{
+display:flex;
+justify-content:center;
+gap:30px;
+padding:40px;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0px 4px 10px rgba(0,0,0,0.2);
+width:200px;
+text-align:center;
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+.card h3{
+color:#d6336c;
+}
+
+/* contacto */
+
+.contacto{
+background:#ffccd5;
+padding:40px;
+text-align:center;
+}
+
+footer{
+background:#ff85a2;
+color:white;
+text-align:center;
+padding:10px;
+}
+
+</style>
 </head>
 
 <body>
 
-<h1>Hola soy Fanny</h1>
-<p>Esta es mi página web para mi tarea.</p>
+<header>
+<h1>Pastelería Dulce Encanto</h1>
+<p>Los pasteles más deliciosos de la ciudad</p>
+</header>
+
+<nav>
+<a href="#">Inicio</a>
+<a href="#">Pasteles</a>
+<a href="#">Cupcakes</a>
+<a href="#">Contacto</a>
+</nav>
+
+<section class="hero">
+<h2>Endulza tu día con nuestros postres</h2>
+<p>Pasteles artesanales para cualquier ocasión</p>
+</section>
+
+<section class="productos">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1559620192-032c4bc4674e">
+<h3>Pastel de Chocolate</h3>
+<p>$250</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3">
+<h3>Cupcakes</h3>
+<p>$25 c/u</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1621303837174-89787a7d4729">
+<h3>Pastel de Fresa</h3>
+<p>$270</p>
+</div>
+
+</section>
+
+<section class="contacto">
+<h2>Haz tu pedido</h2>
+<p>📍 Toluca, México</p>
+<p>📞 722 000 0000</p>
+<p>📧 dulces@pasteleria.com</p>
+</section>
+
+<footer>
+<p>© 2026 Pastelería Dulce Encanto</p>
+</footer>
 
 </body>
 </html>
